@@ -11,3 +11,6 @@ So, here I will try to describe some of the useful tricks to identify locators f
 ![image](https://user-images.githubusercontent.com/52617545/88621753-e2767880-d0be-11ea-92ec-7e0c194935e1.png)
 
 ##### 3. document.getElementsByClassName() : This method returns an array-like objects of all child elements which have all of the given class name(s).
+![image](https://user-images.githubusercontent.com/52617545/88622141-c2938480-d0bf-11ea-9eac-a08d39d0f133.png)
+
+##### 4. document.getElementsByTagName() : This method return an array-like objects of all child elements which have all of the given tag name(s).
