@@ -14,3 +14,6 @@ So, here I will try to describe some of the useful tricks to identify locators f
 ![image](https://user-images.githubusercontent.com/52617545/88622141-c2938480-d0bf-11ea-9eac-a08d39d0f133.png)
 
 ##### 4. document.getElementsByTagName() : This method return an array-like objects of all child elements which have all of the given tag name(s).
+![image](https://user-images.githubusercontent.com/52617545/88622545-aba16200-d0c0-11ea-9fd5-af6aefa653c6.png)
+
+##### 5. document.querySelector() : This methods returns the first element within the document that matches the specified selector. If no matches are found, `null` is returned.
