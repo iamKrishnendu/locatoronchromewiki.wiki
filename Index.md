@@ -8,6 +8,6 @@ So, here I will try to describe some of the useful tricks to identify locators f
 ![image](https://user-images.githubusercontent.com/52617545/88582456-5fc4cd80-d06c-11ea-9b86-4c17857330b9.png)
 
 ##### 2. document.getElementById() : This is an alternative of `By.id('id')` in Selenium, returns the element reference based on unique id of the element.
+![image](https://user-images.githubusercontent.com/52617545/88621753-e2767880-d0be-11ea-92ec-7e0c194935e1.png)
 
-
-
+##### 3. document.getElementsByClassName() : This method returns an array-like objects of all child elements which have all of the given class name(s).
