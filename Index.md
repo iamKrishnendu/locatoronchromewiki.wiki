@@ -1,0 +1,13 @@
+# The way of locator finding in Chrome
+  The issue with the latest chrome browser is, it's not highlighting the elements if we want to find it from `Elements` tab by pressing `ctrl + f`, as chrome is being used widely for Test Automation so it is quite difficult nowadays for Test Automation developers to fetch and identify the unique and valid locators.  
+So now what could be an alternative for this? The answer is `console` of `chrome dev tools`. 
+
+So, here I will try to describe some of the useful tricks to identify locators from `Console` tab of `Chrome Dev-Tools`. 
+
+##### 1. $x("XPath") : Most of us quite familiar with `$x('xpath')`, this returns the element reference on the console using `xpath` only.
+![image](https://user-images.githubusercontent.com/52617545/88582456-5fc4cd80-d06c-11ea-9b86-4c17857330b9.png)
+
+##### 2. document.getElementById() : This is an alternative of `By.id('id')` in Selenium, returns the element reference based on unique id of the element.
+
+
+
