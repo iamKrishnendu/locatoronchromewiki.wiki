@@ -17,3 +17,8 @@ So, here I will try to describe some of the useful tricks to identify locators f
 ![image](https://user-images.githubusercontent.com/52617545/88622545-aba16200-d0c0-11ea-9fd5-af6aefa653c6.png)
 
 ##### 5. document.querySelector() : This methods returns the first element within the document that matches the specified selector. If no matches are found, `null` is returned.
+![image](https://user-images.githubusercontent.com/52617545/88623120-e9eb5100-d0c1-11ea-9e4b-e5f8118f9304.png)
+
+* Note:  `document.querySelector()` is capable to work with any type of locators. `CssSelector` has been used in the snapshot
+
+##### 5. document.querySelectorAll()
